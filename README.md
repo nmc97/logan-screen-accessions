@@ -184,11 +184,12 @@ SRR19201055     94555444        10510.76        765643  85.11
 6. Move scripts out of workflow directory into scripts directory
 7. Write it so that it builds mamba environments within rules (maybe not neccessary in this case)
 8. Consider changing minimap to deal with contigs using `-x asm5`
-9. Change how it calculates metrics (tools availible for this)
+9. Change how it calculates metrics (tools availible for this - https://github.com/wwood/CoverM (note: fails so may need to run it separately))
 10. Think about removing more files if needed
 11. Consider how it could work for multiple query sequences (saves downloading the same thing over and over again for different queries)
 12. Figure out why the LAYOUT finding doesn't always work well
 
+    
 ## More about Logan
 **GitHub:** https://github.com/IndexThePlanet/Logan
 **Preprint:** https://www.biorxiv.org/content/10.1101/2024.07.30.605881v1
