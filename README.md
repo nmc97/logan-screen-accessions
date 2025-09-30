@@ -188,7 +188,7 @@ SRR19201055     94555444        10510.76        765643  85.11
 10. Think about removing more files if needed
 11. Consider how it could work for multiple query sequences (saves downloading the same thing over and over again for different queries)
 12. Figure out why the LAYOUT finding doesn't always work well
-
+13. Handle situtations where accessions have multiple runs - e.g: SAMN06061934
     
 ## More about Logan
 **GitHub:** https://github.com/IndexThePlanet/Logan
